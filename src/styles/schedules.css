@@ -1,0 +1,97 @@
+.schedules {
+    
+    header {
+        display: flex;
+        justify-content: space-between;
+
+        padding-inline: 1.25rem;
+        padding-block: 0.75rem;
+        border-radius: 5px;
+        border-bottom: 1px solid var(--border-primary);
+
+        background-color: var(--background-tertiary);
+        & .period {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;  
+            
+            img {
+                width: 20px;
+                height: 20px;
+            }
+
+            strong {
+                color: var(--content-primary);
+                font: var(--label-lg);
+            }
+        }
+
+        & span {
+            color: var(--content-secondary);
+            font: var(--label-lg);                   
+        }
+
+    }
+}
+
+.period {
+    border-radius: 5px;
+    background-color: var(--background-tertiary);
+
+    & ul {
+        padding-block: 2.25rem;
+        padding-inline: 1.25rem;
+
+        & li {
+            display: flex;
+            justify-content: space-between;
+            
+            padding-block: 1rem;
+            border-bottom: 1px solid var(--border-primary);
+            & .hour {
+                display: flex;
+                align-items: center;
+                gap: 0.5rem;
+
+                padding-inline: 0.5rem;
+                
+                & span {
+                    color: var(--content-primary);
+                    font: var(--label-md);
+                }
+                & p {
+                    color: var(--content-primary);
+                    font: var(--label-sm);
+                }
+            }
+
+            strong {
+                color: var(--content-secondary);
+                font: var(--paragraph-sm);
+            }
+
+            & a {
+                color: var(--content-secondary);
+                font: var(--paragraph-sm);
+
+                text-decoration: none;
+            }
+            
+            & a:hover {
+                color: var(--content-primary);
+                text-decoration: underline;
+            }
+        }
+    }
+}
+
+@media (max-width: 30rem) {
+  :root {
+    font-size: 14px;
+  }
+
+  .container {
+    width: calc(100vw - 2rem);
+    
+  }
+}

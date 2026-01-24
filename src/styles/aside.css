@@ -1,0 +1,55 @@
+header {
+    display: flex;
+    justify-content: center;
+
+    margin-top: 2rem;
+
+    div {
+        margin-right: 1rem;
+
+        & h1 {
+            color: var(--content-primary);
+            font: var(--title);
+            margin-bottom: 0.5rem;
+        }
+
+        & p {
+            color: var(--content-secondary);
+            font: var(--paragraph-md);
+        }
+    }
+
+    .input{
+        outline: .0625rem solid var(--border-primary);
+        border-radius: .5rem;
+
+        height: 2.5rem;
+        padding-inline: .75rem;
+        margin-block: auto;
+
+        display: flex;
+        align-items: center;
+        gap: .625rem;
+
+        & > input{
+            all: unset;
+            width: 100%;
+            color: var(--content-secondary);
+
+            font: var(--paragraph-md);
+        }
+    }
+
+    ::-webkit-calendar-picker-indicator{
+        cursor: pointer;
+        background: url("../assets/arrow-down.svg") no-repeat center;
+    }
+    
+}
+
+@media (max-width: 30rem) {
+    header {
+        display: flex;
+        flex-direction: column;
+    }
+}

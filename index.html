@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link rel="stylesheet" href="./src/styles/index.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Mundo Pet</title>
+</head>
+<body>
+    <main>
+        <div class="logo">
+            <img src="./src/assets/dog.svg" alt="pet">
+            <h1>MUNDO PET</h1>
+        </div>
+
+    </main>
+    <aside>
+        <header class="container">
+            <div>
+                <h1>Sua agenda</h1>
+                <p>
+                    Aqui voçê pode ver todos os cliente e serviços agendados para hoje.
+                </p>
+            </div>
+
+            <div class="input input-date">
+                <img src="./src/assets/calendar.svg" alt="">
+                <input type="date" name="date" id="date" required>
+            </div>
+        </header>
+
+        <section class="schedules container">
+            <div class="period period-morning">
+                <header>
+                    <div class="period">
+                        <img src="./src/assets/morning.svg" alt="">
+                        <strong>Manhã</strong>
+                    </div>
+                    <span>09h-12h</span>
+                </header>
+                <ul class="schedules-morning">
+                    <li>
+                        <div class="hour">
+                            <span>09:00</span>
+                            <p>Thor <strong>/ Fernanda Costa</strong></p>
+                        </div>
+                        <div class="services">
+                            <strong>Vacinação</strong>
+                        </div>
+                        <div class="remove">
+                            <a href="#">Remover agendamento</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="period period-aftenoon">
+                <header>
+                    <div class="period">
+                        <img src="./src/assets/afternoon.svg" alt="">
+                        <strong>Tarde</strong>
+                    </div>
+                    <span>13h-18h</span>
+                </header>
+                <ul class="schedules-afternoon">
+                    <li>
+                        <div class="hour">
+                            <span>13:00</span>
+                            <p>Mel <strong>/ João Souza</strong></p>
+                        </div>
+                        <div class="services">
+                            <strong>Corte de Unhas</strong>
+                        </div>
+                        <div class="remove">
+                            <a href="#">Remover agendamento</a>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="hour">
+                            <span>14:00</span>
+                            <p>Bella <strong>/ Pedro Martins</strong></p>
+                        </div>
+                        <div class="services">
+                            <strong>Aplicação de Anti-pulgas</strong>
+                        </div>
+                        <div class="remove">
+                            <a href="#">Remover agendamento</a>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="hour">
+                            <span>15:00</span>
+                            <p>Simba <strong>/ Juliana Rocha</strong></p>
+                        </div>
+                        <div class="services">
+                            <strong>Tosa Higiênica</strong>
+                        </div>
+                        <div class="remove">
+                            <a href="#">Remover agendamento</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="period period-night">
+                <header>
+                    <div class="period">
+                        <img src="./src/assets/night.svg" alt="">
+                        <strong>Noite</strong>
+                    </div>
+                    <span>19h-21h</span>
+                </header>
+                <ul class="schedules-night">
+                    <li>
+                        <div class="hour">
+                            <span>20:00</span>
+                            <p>Max <strong>/ Camila Santos</strong></p>
+                        </div>
+                        <div class="services">
+                            <strong>Limpeza de Dentes</strong>
+                        </div>
+                        <div class="remove">
+                            <a href="#">Remover agendamento</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </aside>
+    <footer>
+        <button type="submit" popovertarget="modal">
+            NOVO AGENDAMENTO
+        </button>
+        <div class="modal" id="modal" popover="modal">
+            <h2>Agende um atendimento</h2>
+            <p>Preencha os dados do cliente para realizar o agendamento:</p>
+
+            <form>
+                <div class="input-wrapper">
+                    <label for="name" id="name">Nome do tutor</label>
+                    <div class="input-group">
+                        <img src="./src/assets/person.svg" alt="">
+                        <input type="text" name="name" id="name" placeholder="Helena Souza">
+                    </div>
+                </div>
+                <div class="input-wrapper">
+                    <label for="pet-name" id="pet-name">Nome do pet</label>
+                    <div class="input-group">
+                        <img src="./src/assets/pet.svg" alt="">
+                        <input type="text" name="pet-name" id="pet-name" placeholder="Cheddar">
+                    </div>
+                </div>
+                <div class="input-wrapper">
+                    <label for="phone" id="phone">Telefone</label>
+                    <div class="input-group">
+                        <img src="./src/assets/phone.svg" alt="">
+                        <input type="number" name="phone" id="phone" placeholder="(00) 0 0000-0000">
+                    </div>
+                </div>
+                <div class="input-wrapper">
+                    <label for="services">Descrição e serviços</label>
+                    <div class="text-area">
+                        <textarea name="description" id="description" placeholder="Banho e tosa" maxlength="72" required></textarea>
+                    </div>
+                </div>
+                <div class="when">
+                    <div class="input-date">
+                        <label for="date">Data</label>
+                        <div class="date">
+                            <img src="./src/assets/calendar.svg" alt="">
+                            <input type="date" name="date" id="date">
+                        </div>
+                    </div>
+                    <div class="input-hour">
+                        <label for="hours">Hora</label>
+                        <select name="hours" id="hours">
+                            <!-- Conteúdo renderizado pelo JS -->
+                        </select>
+                    </div>
+                </div>
+            </form>
+            <div class="close-modal">
+                <button popovertarget="modal" class="close-modal">
+                    AGENDAR
+                </button>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

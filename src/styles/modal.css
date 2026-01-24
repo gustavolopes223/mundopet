@@ -1,0 +1,138 @@
+.modal {
+    margin: auto;
+    border: none;
+    border-radius: 10px;
+
+    padding-block: 2.3rem;
+    padding-inline: 2.5rem;
+
+    background-color: var(--background-secondary);
+
+    & h2 {
+        color: var(--content-primary);
+        font: var(--title);
+        margin-bottom: 0.3rem;
+    }
+    & p {
+        color: var(--content-secondary);
+        font: var(--paragraph-sm);
+        margin-bottom: 1.75rem;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    label {
+        color: var(--content-primary);
+        font: var(--label-md);
+    }
+
+    .input-group {
+        outline: .0625rem solid var(--border-primary);
+        border-radius: 5px;
+
+        margin-top: 0.5rem;       
+        width: inherit;
+        height: 2.6rem;
+
+        background-color: inherit;
+        & input {
+            all: unset;
+
+            width: inherit;
+            max-width: inherit;
+
+            color: var(--content-secondary);
+            font: 400 1rem/150% var(--font-1);
+        }
+        & img{
+            width: 15px;
+            height: 15px;
+            margin-left: 10px;
+            margin-top: 10px;
+        }
+
+        .input-wrapper {
+            margin: auto;
+        }
+    }
+}
+
+.text-area {
+    width: inherit;
+    margin-top: 0.5rem;
+
+    outline: .0625rem solid var(--border-primary);
+    border-radius: 5px;
+    & textarea {
+        all: unset;
+
+        width: inherit;
+        height: 4rem;
+        padding-left: 0.5rem;
+        padding-top: 0.5rem;
+
+        color: var(--content-secondary);
+        font: 400 1rem/150% var(--font-1);
+
+        background-color: inherit;
+    }
+}
+
+.when {
+    display: flex;
+    gap: 1rem;
+
+    width: inherit;
+    height: 4.75rem;
+    & .date {
+        display: flex;
+        align-items: center;
+
+        padding-inline: 5px;
+        outline: .0625rem solid var(--border-primary);
+        border-radius: .5rem;
+
+        height: 2.5rem;
+        margin-block: auto;
+        margin-top: 0.6rem;
+
+        & > input{
+            all: unset;
+            width: 100%;
+            color: var(--content-secondary);
+
+            font: var(--paragraph-md);
+        }
+
+        & img {
+            width: 15px;
+            height: 15px;
+        }
+        ::-webkit-calendar-picker-indicator {
+            cursor: pointer;
+            background: url(../assets/arrow-down.svg) no-repeat center;
+        }
+    }
+
+    & .input-hour {
+        display: flex;
+        flex-direction: column;
+
+        & select {
+            margin-top: 1rem;
+            border: 1px solid red;
+        }
+    }
+
+}
+
+.close-modal {
+    display: flex;
+    justify-content: end;
+
+    margin-top: 1.75rem;
+}
