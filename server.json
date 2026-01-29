@@ -1,0 +1,55 @@
+{
+  "schedules": [
+    {
+      "id": "1769631070498",
+      "name": "Gustavo Lopes",
+      "pet": "Bartolomew",
+      "phone": "27998979791",
+      "services": "Banho e tosa",
+      "date": "2026-01-28",
+      "when": "2026-01-28T14:00:00.000Z"
+    },
+    {
+      "id": "1769631110763",
+      "name": "Helena Souza",
+      "pet": "Cheddar",
+      "phone": "00000000000",
+      "services": "Corte de unha",
+      "date": "",
+      "when": null
+    },
+    {
+      "id": "1769631158737",
+      "name": "Helena Souza",
+      "pet": "Cheddar",
+      "phone": "00000000000",
+      "services": "Corta a unha",
+      "date": "2026-01-28",
+      "when": "2026-01-28T13:00:00.000Z"
+    },
+    {
+      "id": "1769631447212",
+      "name": "LOPES",
+      "pet": "Piru",
+      "phone": "0000000000",
+      "services": "Cirurgia",
+      "date": "2026-01-28",
+      "when": "2026-01-28T19:00:00.000Z"
+    },
+    {
+      "id": "1769631472769",
+      "name": "Microfone",
+      "pet": "ghfd",
+      "phone": "00000",
+      "services": "Matar",
+      "date": "2026-01-28",
+      "when": "2026-01-28T23:00:00.000Z"
+    },
+    {
+      "id": "1459"
+    },
+    {
+      "id": "7673"
+    }
+  ]
+}
